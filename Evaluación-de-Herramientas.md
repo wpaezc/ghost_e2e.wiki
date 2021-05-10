@@ -19,6 +19,7 @@
 # Evaluación de Kraken
 ### Pros
 
+- Facilita el uso del patrón Give/When/Then
 - Al usar Cucumber(Gherkin), se puede encontrar documentación sobre eso.
 - Al user Selenium, se puede encontrar documentación sobre eso.
 - Permite documentar los escenarios de prueba en un lenguaje comun a todos los stackeholders.
