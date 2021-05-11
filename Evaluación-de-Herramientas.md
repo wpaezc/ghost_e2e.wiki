@@ -22,7 +22,7 @@
 
 - Facilita el uso del patrón Give/When/Then
 - Al usar Cucumber(Gherkin), se puede encontrar documentación sobre eso.
-- Al user Selenium, se puede encontrar documentación sobre eso.
+- Al usar Selenium, se puede encontrar documentación sobre la herramienta.
 - Permite documentar los escenarios de prueba en un lenguaje comun a todos los stackeholders.
 - Permite crear pruebas donde se requiera intercomunicación entre dos usuarios.
 
