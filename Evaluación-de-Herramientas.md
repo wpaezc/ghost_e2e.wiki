@@ -15,7 +15,7 @@
 - Para _assertions_ o _expectations_ toca instalar otra libreria como Jest o Mocha.
 - A diferencia de Cypress, toca correr cada test de forma individual, por defecto no existe una forma de correr todo el test suite.
 - No tiene un archivo de configuración, toca implementarlo.
-- No tiene un patro de uso de carpetas para organizar los tests.
+- No tiene un patrón de uso de carpetas para organizar los tests.
 
 # Evaluación de Kraken
 ### Pros
