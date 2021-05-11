@@ -11,6 +11,7 @@
 ### Contras
 
 - Muy dificil de hacer debug de un error en el momento exacto, depende mucho de hacer screenshots
+- Se requiere mucho tiempo configurando el proyecto para tener un estandar, por ejemplo donde van los screenshots.
 - Para _assertions_ o _expectations_ toca instalar otra libreria como Jest o Mocha.
 - A diferencia de Cypress, toca correr cada test de forma individual, por defecto no existe una forma de correr todo el test suite.
 - No tiene un archivo de configuración, toca implementarlo.
